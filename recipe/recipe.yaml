@@ -15,6 +15,7 @@ source:
 
 build:
   number: 2
+  skip: osx and x86_64
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
