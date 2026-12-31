@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: hll
-  version: "3.0.0"
+  version: "4.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9f17e21f1d41c5c6e50990b730e28a6baa9d06e6c62bb320c8e8d2a4f17634b9
+  sha256: aba6a3318dcc82ad26d71d214600480c31d66261b3a317167df32cb2d1693ded
 
 build:
-  number: 2
+  number: 0
   skip: osx and x86_64
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
